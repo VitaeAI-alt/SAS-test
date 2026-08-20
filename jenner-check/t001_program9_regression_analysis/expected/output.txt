@@ -1,0 +1,246 @@
+                                      Logistic Regression for Predicting Diabetes
+
+           The LOGISTIC Procedure            
+              Model Information              
+
+Data Set                   WORK.ANALYSIS_DATA
+Response Variable          Diabetes_bin      
+Number of Response Levels  2                 
+Model                      binary logit      
+Optimization Technique     Fisher's scoring  
+
+Number of Observations Read        27
+Number of Observations Used        27
+
+              Response Profile              
+  Probability modeled is Diabetes_bin='1'   
+
+Ordered Value  Diabetes_bin  Total Frequency
+-------------  ------------  ---------------
+            1  0                          20
+            2  1                           7
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                32.903                    18.217
+SC                 34.199                    23.401
+-2 Log L           30.903                    10.217
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     20.6857         3      0.0001
+Score                14.4426         3      0.0024
+Wald                  2.6695         3      0.4454
+
+                  Analysis of Maximum Likelihood Estimates                  
+
+Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------  --------  --------  --------------  ---------------  ----------
+Intercept           1   16.3406         14.1688           1.3300      0.2488
+Log_Insulin         1    5.2930          3.4461           2.3591      0.1246
+Log_HDL             1  -10.8451          9.5852           1.2802      0.2579
+Log_LDL             1  -26.7120         18.6456           2.0524      0.1520
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+    5.7691         8      0.6731
+
+                 Odds Ratio Estimates                  
+
+                             95% Wald Confidence Limits
+Effect       Point Estimate                            
+-----------  --------------  ------------  ------------
+Log_Insulin         198.939         0.232      >999.999
+Log_HDL              <0.001        <0.001      >999.999
+Log_LDL              <0.001        <0.001      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      95.7  Somers' D     0.914
+Percent Discordant       4.3  Gamma         0.914
+Percent Tied             0.0  Tau-a         0.365
+Pairs                    140  c             0.957
+
+                                      Logistic Regression for Predicting Diabetes
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      95.7  Somers' D     0.914
+Percent Discordant       4.3  Gamma         0.914
+Percent Tied             0.0  Tau-a         0.365
+Pairs                    140  c             0.957
+
+                                 Logistic Regression for Predicting Insulin Resistance
+
+             The LOGISTIC Procedure              
+                Model Information                
+
+Data Set                   WORK.ANALYSIS_DATA    
+Response Variable          Insulin_resistance_bin
+Number of Response Levels  2                     
+Model                      binary logit          
+Optimization Technique     Fisher's scoring      
+
+Number of Observations Read        27
+Number of Observations Used        27
+
+                   Response Profile                   
+  Probability modeled is Insulin_resistance_bin='1'   
+
+Ordered Value  Insulin_resistance_bin  Total Frequency
+-------------  ----------------------  ---------------
+            1  0                                    22
+            2  1                                     5
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                27.875                    29.094
+SC                 29.171                    34.278
+-2 Log L           25.875                    21.094
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      4.7807         3      0.1886
+Score                 4.6182         3      0.2020
+Wald                  3.5843         3      0.3100
+
+                  Analysis of Maximum Likelihood Estimates                  
+
+Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------  --------  --------  --------------  ---------------  ----------
+Intercept           1    0.4519          3.1348           0.0208      0.8854
+Log_Insulin         1    0.7990          0.6752           1.4003      0.2367
+Log_HDL             1   -2.4712          2.2576           1.1982      0.2737
+Log_LDL             1   -3.0508          2.4274           1.5797      0.2088
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+   12.1312         8      0.1454
+
+                 Odds Ratio Estimates                  
+
+                             95% Wald Confidence Limits
+Effect       Point Estimate                            
+-----------  --------------  ------------  ------------
+Log_Insulin           2.223         0.592         8.352
+Log_HDL               0.084         0.001         7.054
+Log_LDL               0.047        <0.001         5.511
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      82.7  Somers' D     0.655
+Percent Discordant      17.3  Gamma         0.655
+Percent Tied             0.0  Tau-a         0.205
+Pairs                    110  c             0.827
+
+                                 Logistic Regression for Predicting Insulin Resistance
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      82.7  Somers' D     0.655
+Percent Discordant      17.3  Gamma         0.655
+Percent Tied             0.0  Tau-a         0.205
+Pairs                    110  c             0.827
+
+                                Logistic Regression for Predicting Metabolic Syndrome HD
+
+           The LOGISTIC Procedure            
+              Model Information              
+
+Data Set                   WORK.ANALYSIS_DATA
+Response Variable          Mets_HD_bin       
+Number of Response Levels  2                 
+Model                      binary logit      
+Optimization Technique     Fisher's scoring  
+
+Number of Observations Read        27
+Number of Observations Used        27
+
+             Response Profile              
+  Probability modeled is Mets_HD_bin='1'   
+
+Ordered Value  Mets_HD_bin  Total Frequency
+-------------  -----------  ---------------
+            1  0                         14
+            2  1                         13
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                39.393                    23.258
+SC                 40.689                    28.441
+-2 Log L           37.393                    15.258
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     22.1352         3      <.0001
+Score                14.8624         3      0.0019
+Wald                  5.4794         3      0.1399
+
+                  Analysis of Maximum Likelihood Estimates                  
+
+Parameter          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+-----------  --------  --------  --------------  ---------------  ----------
+Intercept           1  -10.1147          6.5656           2.3733      0.1234
+Log_Insulin         1    1.6812          0.9429           3.1791      0.0746
+Log_HDL             1  -11.8098          5.5234           4.5716      0.0325
+Log_LDL             1    7.7978          5.2784           2.1824      0.1396
+
+Hosmer and Lemeshow Goodness-of-Fit Test
+
+Chi-Square        DF  Pr > ChiSq
+----------  --------  ----------
+    9.8390         8      0.2765
+
+                 Odds Ratio Estimates                  
+
+                             95% Wald Confidence Limits
+Effect       Point Estimate                            
+-----------  --------------  ------------  ------------
+Log_Insulin           5.372         0.846        34.099
+Log_HDL              <0.001        <0.001         0.374
+Log_LDL            >999.999         0.078      >999.999
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      95.1  Somers' D     0.901
+Percent Discordant       4.9  Gamma         0.901
+Percent Tied             0.0  Tau-a         0.467
+Pairs                    182  c             0.951
+
+                                Logistic Regression for Predicting Metabolic Syndrome HD
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      95.1  Somers' D     0.901
+Percent Discordant       4.9  Gamma         0.901
+Percent Tied             0.0  Tau-a         0.467
+Pairs                    182  c             0.951
+

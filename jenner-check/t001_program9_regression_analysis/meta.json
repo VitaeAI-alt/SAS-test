@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_program9_regression_analysis",
+  "source_file": "Program 9.sas",
+  "source_blob_sha": "e203be4c282d1f7f657c69d042982868deadd146",
+  "source_commit": "3afc5183398ff87896cb24411763ea308ec2f054",
+  "notes": "Logistic-regression/AUC analysis (Diabetes, Insulin resistance, Metabolic Syndrome HD outcomes) via the repo's %regression_analysis macro, run against a 27-row sample drawn from the same 17 columns as the original Example_Anrew.xlsx workbook (mix of Y/N across all three outcome variables). PROC IMPORT of the absolute-path xlsx was replaced with an inline DATALINES block carrying the same column layout and types PROC IMPORT would have produced; the data-prep DATA step and the regression macro are otherwise byte-identical to the original. The macro's PROC SGPLOT ROC/ROCANNO block was omitted: ROC and ROCANNO are not documented PROC SGPLOT statements in SAS 9.4 (ROC belongs to PROC LOGISTIC/PROC PHREG; ROCANNO does not exist), confirmed against the local SAS 9.4 doc catalog and a sas-expert FIX verdict -- not a Jenner bug, so no regression test filed. The three logistic regressions and AUC/association steps run clean (status=ok, exit_code=0, zero parse/runtime warnings), reproduced identically across two POSTs."
+}
