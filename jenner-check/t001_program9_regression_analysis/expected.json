@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-20T13:20:00Z",
+  "_captured_run_id": "r_a92440d3c9d14cddb5c31643f97ed27f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.imported_data (27 rows, 17 columns).",
+    "NOTE: Wrote analysis_data (27 rows, 28 columns).",
+    "NOTE: Output dataset log_Diabetes_bin written with 27 observations.",
+    "NOTE: Output dataset log_Insulin_resistance_bin written with 27 observations.",
+    "NOTE: Output dataset log_Mets_HD_bin written with 27 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

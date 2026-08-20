@@ -1,0 +1,99 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.imported_data
+
+NOTE: Processing inline DATALINES (27 lines)
+
+NOTE: Read 27 rows from DATALINES.
+NOTE: Wrote work.imported_data (27 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA analysis_data
+
+
+NOTE: Read 27 rows from work.imported_data.
+NOTE: Wrote analysis_data (27 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+MLOGIC(REGRESSION_ANALYSIS):  Beginning execution.
+MLOGIC(REGRESSION_ANALYSIS):  Parameter OUTCOME has value Diabetes_bin
+MLOGIC(REGRESSION_ANALYSIS):  Parameter LABEL has value Diabetes
+SYMBOLGEN:  Macro variable OUTCOME resolves to Diabetes_bin
+SYMBOLGEN:  Macro variable LABEL resolves to Diabetes
+SYMBOLGEN:  Macro variable OUTCOME resolves to Diabetes_bin
+SYMBOLGEN:  Macro variable OUTCOME resolves to Diabetes_bin
+MPRINT(REGRESSION_ANALYSIS):   proc logistic data=analysis_data plots(only)=roc;
+MPRINT(REGRESSION_ANALYSIS):   model Diabetes_bin(event='1') = Log_Insulin Log_HDL Log_LDL / lackfit;
+MPRINT(REGRESSION_ANALYSIS):   title "Logistic Regression for Predicting Diabetes";
+MPRINT(REGRESSION_ANALYSIS):   output out=log_Diabetes_bin predicted=predicted_prob p=p;
+MPRINT(REGRESSION_ANALYSIS):   run;
+MPRINT(REGRESSION_ANALYSIS):   proc logistic data=analysis_data;
+MPRINT(REGRESSION_ANALYSIS):   model Diabetes_bin(event='1') = Log_Insulin Log_HDL Log_LDL;
+MPRINT(REGRESSION_ANALYSIS):   ods select Association;
+MPRINT(REGRESSION_ANALYSIS):   run;
+NOTE: PROC LOGISTIC data=analysis_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset log_Diabetes_bin written with 27 observations.
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC LOGISTIC data=analysis_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+MLOGIC(REGRESSION_ANALYSIS):  Beginning execution.
+MLOGIC(REGRESSION_ANALYSIS):  Parameter OUTCOME has value Insulin_resistance_bin
+MLOGIC(REGRESSION_ANALYSIS):  Parameter LABEL has value Insulin Resistance
+SYMBOLGEN:  Macro variable OUTCOME resolves to Insulin_resistance_bin
+SYMBOLGEN:  Macro variable LABEL resolves to Insulin Resistance
+SYMBOLGEN:  Macro variable OUTCOME resolves to Insulin_resistance_bin
+SYMBOLGEN:  Macro variable OUTCOME resolves to Insulin_resistance_bin
+MPRINT(REGRESSION_ANALYSIS):   proc logistic data=analysis_data plots(only)=roc;
+MPRINT(REGRESSION_ANALYSIS):   model Insulin_resistance_bin(event='1') = Log_Insulin Log_HDL Log_LDL / lackfit;
+MPRINT(REGRESSION_ANALYSIS):   title "Logistic Regression for Predicting Insulin Resistance";
+MPRINT(REGRESSION_ANALYSIS):   output out=log_Insulin_resistance_bin predicted=predicted_prob p=p;
+MPRINT(REGRESSION_ANALYSIS):   run;
+MPRINT(REGRESSION_ANALYSIS):   proc logistic data=analysis_data;
+MPRINT(REGRESSION_ANALYSIS):   model Insulin_resistance_bin(event='1') = Log_Insulin Log_HDL Log_LDL;
+MPRINT(REGRESSION_ANALYSIS):   ods select Association;
+MPRINT(REGRESSION_ANALYSIS):   run;
+NOTE: PROC LOGISTIC data=analysis_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset log_Insulin_resistance_bin written with 27 observations.
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC LOGISTIC data=analysis_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+MLOGIC(REGRESSION_ANALYSIS):  Beginning execution.
+MLOGIC(REGRESSION_ANALYSIS):  Parameter OUTCOME has value Mets_HD_bin
+MLOGIC(REGRESSION_ANALYSIS):  Parameter LABEL has value Metabolic Syndrome HD
+SYMBOLGEN:  Macro variable OUTCOME resolves to Mets_HD_bin
+SYMBOLGEN:  Macro variable LABEL resolves to Metabolic Syndrome HD
+SYMBOLGEN:  Macro variable OUTCOME resolves to Mets_HD_bin
+SYMBOLGEN:  Macro variable OUTCOME resolves to Mets_HD_bin
+MPRINT(REGRESSION_ANALYSIS):   proc logistic data=analysis_data plots(only)=roc;
+MPRINT(REGRESSION_ANALYSIS):   model Mets_HD_bin(event='1') = Log_Insulin Log_HDL Log_LDL / lackfit;
+MPRINT(REGRESSION_ANALYSIS):   title "Logistic Regression for Predicting Metabolic Syndrome HD";
+MPRINT(REGRESSION_ANALYSIS):   output out=log_Mets_HD_bin predicted=predicted_prob p=p;
+MPRINT(REGRESSION_ANALYSIS):   run;
+MPRINT(REGRESSION_ANALYSIS):   proc logistic data=analysis_data;
+MPRINT(REGRESSION_ANALYSIS):   model Mets_HD_bin(event='1') = Log_Insulin Log_HDL Log_LDL;
+MPRINT(REGRESSION_ANALYSIS):   ods select Association;
+MPRINT(REGRESSION_ANALYSIS):   run;
+NOTE: PROC LOGISTIC data=analysis_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset log_Mets_HD_bin written with 27 observations.
+NOTE: ODS plot written: logistic_roc.spec.json
+NOTE: PROC LOGISTIC ODS Graphics generated.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC LOGISTIC data=analysis_data
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
